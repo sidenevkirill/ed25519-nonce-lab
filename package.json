@@ -1,0 +1,13 @@
+{
+  "name": "ed25519-nonce-lab",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+  "start": "node src/index.js",
+  "test": "node --test test/test.js"
+},
+  "dependencies": {
+    "@noble/curves": "^1.9.8",
+    "@noble/hashes": "^1.8.2"
+  }
+}
