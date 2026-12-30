@@ -11,6 +11,7 @@
 
 ```bash
 npm install
+```
 
 ## Формулы
 
