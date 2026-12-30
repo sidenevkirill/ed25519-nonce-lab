@@ -1,5 +1,7 @@
 # ed25519-nonce-lab
 
+![CI](https://github.com/sidenevkirill/ed25519-nonce-lab/actions/workflows/ci.yaml/badge.svg)
+
 > **Только для обучения и демонстрации.**
 > Код в `src/vulnerable.js` **намеренно уязвим** (предсказуемый nonce).
 > Не используйте его в продакшене и не применяйте к чужим сервисам.
